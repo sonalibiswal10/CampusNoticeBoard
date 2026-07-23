@@ -1,0 +1,11 @@
+<!-- Student ID: 2024EB01194 -->
+<resources>
+    <string name="app_name">CampusNoticeBoard</string>
+    <string name="select_role_prompt">Select Role</string>
+
+    <string-array name="user_roles">
+        <item>@string/select_role_prompt</item>
+        <item>Staff</item>
+        <item>Student</item>
+    </string-array>
+</resources>

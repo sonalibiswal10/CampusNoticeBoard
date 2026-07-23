@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "900983440593",
+    "firebase_url": "https://campus-notice-board-f511c-default-rtdb.firebaseio.com",
+    "project_id": "campus-notice-board-f511c",
+    "storage_bucket": "campus-notice-board-f511c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900983440593:android:e36c8143d6d2a883aef1f0",
+        "android_client_info": {
+          "package_name": "com.sonalib.campusnoticeboard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "900983440593-au41olp2eeo2v005phn2r7sr0eed5s3a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUaCSyyYZ06b7MD1uABoIHiZn_sFXVMpM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "900983440593-au41olp2eeo2v005phn2r7sr0eed5s3a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
